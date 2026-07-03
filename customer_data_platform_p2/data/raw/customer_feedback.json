@@ -1,0 +1,6 @@
+[
+  {"customer_id":1,"rating":5,"feedback":"Good"},
+  {"customer_id":2,"rating":4,"feedback":"Nice"},
+  {"customer_id":3,"rating":2,"feedback":"Bad"},
+  {"customer_id":5,"rating":5,"feedback":"Excellent"}
+]
